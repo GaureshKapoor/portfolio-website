@@ -31,18 +31,10 @@ const AboutContent = () => {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground">About Me</h2>
             <div className="mt-4 space-y-4 text-[15px] text-muted-foreground leading-relaxed">
               <p>
-                Hi, I'm Gauresh 👋. Equal parts engineer and operator, I build AI products at the
-                intersection of data and business, and enjoy owning the full product + delivery
-                lifecycle. I am curious, ambitious, and obsessed with building what's next.
+                Hi, I'm Gauresh 👋. I'm a forward deployed engineer and builder. I ship AI-native products and deploy them inside Fortune 500 and PE-backed companies, owning the work from discovery to go-live. I am curious, ambitious, and obsessed with building what's next.
               </p>
               <p>
-                At <A href="https://www.pwc.com">PwC</A> Deals, I work within the Technology & Data
-                practice, building production AI-native products, LLM platforms, agentic workflows,
-                and data pipelines, plus automation across M&A tech diligence and enterprise
-                analytics. My day-to-day spans AI strategy, agentic product development, data
-                engineering, and on-prem client delivery, partnering directly with Fortune 500
-                clients and PE-backed companies to solve complex operational and technical
-                challenges and drive measurable business impact.
+                At <A href="https://www.pwc.com">PwC</A> Deals, I'm an AI Product Engineer working on applied AI and agent deployment. I've owned 5+ deployments, including AI agents, reporting platforms, and data pipelines. I scope the problem with the client, set the product direction, build it, gate it with evals, and see it through to launch.
               </p>
               <p>
                 Previously, I built GenAI products at <A href="https://www.zetaglobal.com">Zeta Global</A>{" "}
@@ -50,8 +42,7 @@ const AboutContent = () => {
                 Outside of work, I build and ship full-stack AI products from zero to one, most
                 recently <A href="https://joinvault.app">Vault</A>, an agentic AI app for ideation;{" "}
                 <A href="https://ionava.com">Ionava</A>, an angel-backed fintech platform for health
-                and wellness; and <A href="https://www.wist.health">Wist Health</A>, a mental-health
-                AI app published on the App Store.
+                and wellness; and <A href="https://www.wist.health">Wist Health</A>, a mental-health AI companion taken to closed beta on TestFlight.
               </p>
               <p>
                 I studied Statistics & Data Science and Business Economics at{" "}

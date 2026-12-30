@@ -8,17 +8,18 @@ A lineage of building across AI, product, and data.
 
 ### PwC
 
-**Experienced Associate**
+**AI Product Engineer**
 Jun 2026 – Present · San Francisco Bay Area
 Logo: `/logos/pwc.png` · [pwc.com](https://www.pwc.com)
 
-*A global professional-services network. Relocated to the Bay Area and geared up for more, driving AI-native product development inside the Technology & Data practice.*
+*Applied AI and agent deployment. I own AI products for Fortune 500 and PE-backed clients from discovery to go-live, working inside their own infrastructure.*
 
+- Launched a peer intelligence platform that benchmarks competitor KPIs from SEC filings and live news via RAG, plus a Retell voice agent (Deepgram STT, ElevenLabs TTS) giving finance executives cited answers with confidence scores.
 - Architected and deployed an AI reporting platform on Azure (FastAPI, Postgres, OpenAI) for a Fortune 500 finance team, replacing the manual 10-K and quarterly filing process and cutting deliverable production from ~8 hours to 45 minutes for 50+ users.
 - Built AI agents to pull live financial data from Databricks Delta Lake and draft contextual narratives for SEC reporting, gated by evals.
 - Designed AI-driven customer analytics dashboards on Databricks Delta Lake pipelines with LLM-based parsing for a $100B+ Financial Services client, reducing manual synthesis by 60% across 100K+ customer records.
-- Built a financial carveout engine (PyTorch, SQL, OCR pipelines) to extract and reconcile data across 500+ legal/financial docs, supporting 3 PE diligence deals totaling $800M+ and cutting manual extraction by ~70%.
-- Drove AI adoption across Deals by embedding AI-native SOPs, lifting team throughput ~200% across 15 members.
+- Shipped a financial carveout engine using PyTorch, OCR, and LLM parsing to reconcile data across 500+ unstructured legal and financial documents, supporting 3 PE diligence deals worth $800M+ and cutting manual extraction time by ~70%.
+- Standardized AI-native delivery across a 15-person practice with reusable tooling and SOPs, lifting team throughput 200%.
 
 ### PwC
 
@@ -38,9 +39,9 @@ Logo: `/logos/wist.png` · [wist.health](https://www.wist.health)
 
 *B2B mental-health AI built under the Larta Heal.LA 2025 accelerator. I owned Product, Operations, Data, GTM, and Partnerships.*
 
-- Engineered a web + iOS AI wellness companion grounded in psychotherapy, shipped through TestFlight to the App Store.
-- Implemented LLM conversational flows with persistent session state so each user chat and reflection carries prior context.
-- Led product roadmap, tech architecture, discovery with clinicians, and day-to-day ops across a 5-person founding team.
+- Owned product for an AI wellness companion (web + iOS) grounded in psychotherapy, taking it from clinician discovery to a closed beta launch on TestFlight; scoped the B2B offering giving employers anonymized, team-level wellbeing insight.
+- Designed voice-first daily check-ins on a streaming STT, LLM, TTS pipeline (ElevenLabs) with turn detection and persistent session memory, so each conversation builds on the user's prior context and stress patterns.
+- Led roadmap, tech architecture, and day-to-day ops across a 5-person team, prioritizing features from customer feedback.
 
 ---
 

@@ -9,7 +9,8 @@ Gauresh Kapoor's personal portfolio site at **gaureshkapoor.com**, deployed via 
 **Package manager:** **npm only** — pinned via `packageManager` + `engines` in `package.json`. Do NOT run `bun install`/`yarn`/`pnpm` here; other lockfiles are gitignored. Mixing package managers churns `node_modules` and corrupts Vite's cache (the historical cause of dev-server/build hangs).
 **Dev server:** `npm run dev -- --port 3000` (Vite default port is 8080 if `--port` omitted)
 **Build check:** `npm run build` — always verify this passes before pushing
-**Deploy:** push to `main` → Vercel auto-deploys to gaureshkapoor.com (one lockfile = deterministic install)
+**Branch:** all website changes go on the `update` branch, never straight to `main`. Gauresh merges to `main` himself
+**Deploy:** when `main` changes → Vercel auto-deploys to gaureshkapoor.com (one lockfile = deterministic install)
 
 ### If the dev server or build hangs (sits at low CPU, never finishes)
 The cause is almost always an orphaned `vite`/`esbuild` process from a prior session, or a stale Vite cache — NOT the app code (clean cold start is <1s, build ~2–16s). Recover with:
@@ -146,7 +147,7 @@ footer + contact use them. WhatsApp/Instagram/X use inline brand SVGs in `src/co
 **Projects being built:**
 1. **Vault** — full-stack AI platform for agentic task planning
 2. **Ionava** — fintech wellness app (angel-backed)
-3. **Wist Health** — mental-health AI app published on the App Store (through an accelerator)
+3. **Wist Health** — mental-health AI app, closed beta on TestFlight (through an accelerator)
 
 **Achievements:** William F. Sharpe Fellow, $10K GenAI & Health Innovation Grant, FBRC.ai × Luma AI Hackathon
 
@@ -160,14 +161,19 @@ footer + contact use them. WhatsApp/Instagram/X use inline brand SVGs in `src/co
 - **No new dependencies** without a clear reason — the stack is already heavy
 - **No comments** in code unless a non-obvious constraint or workaround
 - **Run `npm run build`** before any push to confirm the build is clean
-- **Push to `main`** to deploy — Vercel picks it up automatically, zero-downtime on normal pushes
+- **Commit to `update`**, never to `main`. Merging to `main` puts the site live through Vercel, and Gauresh does that himself
+- **This repo is public.** Anything pushed, on any branch, can be read by anyone. Keep private notes out
 - **No Lovable references** anywhere — no imports, no branding, no metadata mentions
 - shadcn/ui components live in `src/components/ui/` — add new ones with `npx shadcn@latest add <component>`, don't hand-roll them
 - Framer Motion is available for animations — use it for transitions and entrance effects
 
+## Automatic checks
+
+`.github/workflows/ci.yml` runs lint, types, tests and build on every pull request into `main` and every push to `update`. `main` is locked: changes need a pull request and the `checks` job must pass. Run the same checks locally with `npm run lint && npm run typecheck && npm test && npm run build`.
+
 ## Pull Requests & Claude CI
 
-Two GitHub Actions are installed in `.github/workflows/` (both bill against the Claude subscription via `CLAUDE_CODE_OAUTH_TOKEN`, not a separate API account):
+Two Claude GitHub Actions are installed in `.github/workflows/` (both bill against the Claude subscription via `CLAUDE_CODE_OAUTH_TOKEN`, not a separate API account):
 
 - `claude.yml` — responds to `@claude <request>` mentions in issues/PRs. On-demand only; costs nothing unless invoked.
 - `claude-code-review.yml` — full automated PR review, **gated behind the `claude-review` label**. It runs only when that label is added to a PR. This is deliberate: it does NOT auto-run on every push (that wasted usage on a solo repo).

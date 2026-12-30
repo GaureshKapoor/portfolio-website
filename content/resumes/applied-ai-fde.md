@@ -1,6 +1,6 @@
 # Resume — Applied AI / FDE
 
-**Status:** FINAL as of August 2026. This is the primary track — the site and the rest of `content/` follow it.
+**Status:** Matches the Dec 17, 2026 resume. This is the primary track — the site and the rest of `content/` follow it.
 
 **Target roles (priority order):**
 
@@ -24,32 +24,26 @@
 
 ### SUMMARY
 
-Equal parts engineer and operator, shipping AI-native products and deploying them inside Fortune 500 and PE-backed client infrastructure. Owned 5+ deployments, from discovery to go-live. Agentic AI, full-stack engineering, data, and cloud.
+Forward deployed engineer and builder, shipping AI-native products and deploying them inside Fortune 500 and PE-backed client infrastructure. Owned 5+ deployments, from discovery to go-live. Agentic AI, full-stack engineering, data, and cloud.
 
-### SKILLS
+### EDUCATION
 
-**AI/ML:** LLMs & Agentic Systems • RAG • RLHF • LangChain • Evals & Guardrails • MCP • APIs (Anthropic, OpenAI) • NLP
-**Programming:** Python (PyTorch, Pandas) • SQL • TypeScript • JavaScript • React/Next.js • Vite • Expo • Swift (iOS) • R • C++
-**Backend & Data:** Databricks (Certified GenAI Eng.) • FastAPI • PostgreSQL • MongoDB Atlas • Supabase • PySpark • Tableau
-**Cloud & Tools:** Azure • AWS • GCP • Docker • CI/CD • GitHub Actions • Vercel • Stripe • Sentry • PostHog • Terraform • Linear
-**Integration & Delivery:** REST APIs • OAuth/SSO (Okta, SAML) • Webhooks • Technical Scoping • VPC/On-prem Deployment
+**University of California, Los Angeles (UCLA)** — Los Angeles, CA
+*B.S. in Statistics and Data Science; B.A. in Business Economics (Double Major)* · September 2021 – June 2025
+
+- GPA: 3.8/4.0 | Dean's Honor List (2022-2025) | William F. Sharpe Fellow | Start-Up Nation Fellow
+- Honors: $10K GenAI & Health Innovation Grant; Innovate@UCLA Tech Challenge (1st); FBRC.ai x Luma AI Hackathon (2nd)
 
 ### WORK EXPERIENCE
 
 **PricewaterhouseCoopers (PwC)** — San Francisco, CA
-*Experienced Associate, AI & Data Solutions – AI Product & Deployment* · June 2025 – Present
+*AI Product Engineer – Applied AI & Agent Deployment* · June 2025 – Present
 
+- Launched a peer intelligence platform that benchmarks competitor KPIs from SEC filings and live news via RAG, plus a Retell voice agent (Deepgram STT, ElevenLabs TTS) giving finance executives cited answers with confidence scores.
 - Architected and deployed an AI reporting platform on Azure (FastAPI, Postgres, OpenAI) for a Fortune 500 finance team, replacing the manual 10-K and quarterly filings process; cut deliverable production from ~8 hrs to 45 min for 50+ users.
 - Built AI agents to pull live financial data from Delta Lake and draft contextual narratives for SEC reporting, gated by evals.
 - Shipped a financial carveout engine using PyTorch, OCR, and LLM parsing to reconcile data across 500+ unstructured legal and financial documents; supported 3 PE diligence deals worth $800M+ and reduced manual extraction time ~70%.
 - Standardized AI-native delivery across 15-person practice with reusable tooling and SOPs, lifting team throughput 200%.
-
-**Wist Health** — Los Angeles, CA
-*Product Engineer – B2B Mental-Health AI; Larta Heal.LA Accelerator* · January 2025 – September 2025
-
-- Engineered a web + iOS AI wellness companion grounded in psychotherapy, shipped through TestFlight to the App Store.
-- Implemented LLM conversational flows with persistent session state so each user chat & reflection carries prior context.
-- Led product roadmap, tech architecture, discovery with clinicians, and day-to-day ops across a 5-person founding team.
 
 **Zeta Global** — San Francisco, CA
 *Generative AI Product Intern – AI Agents & Zeta Opportunity Engine* · June 2023 – August 2024
@@ -66,40 +60,39 @@ Equal parts engineer and operator, shipping AI-native products and deploying the
 
 ### PROJECTS & LEADERSHIP
 
-**Vault** — Founder & Product Engineer | joinvault.app · December 2025 – March 2026
+**Wist Health – Healthcare AI** | B2B Mental-Health AI; Larta Heal.LA Accelerator | Link · January 2025 – September 2025
 
-- Shipped a full-stack AI platform for agentic ideation, task-planning and execution built on Next.js, Supabase, and Vercel.
-- Architected core systems across auth, data models, agent flows, billing (Stripe), analytics, and product UX from 0 to 1.
+- Owned product for an AI wellness companion (web + iOS) grounded in psychotherapy, taking it from clinician discovery to closed beta launch; scoped the B2B offering giving employers anonymized, team-level wellbeing insight.
+- Designed voice-first daily check-ins on a streaming STT, LLM, TTS pipeline (ElevenLabs) with turn detection and persistent session memory, so each conversation builds on the user's prior context and stress patterns.
+- Led roadmap, tech architecture, and day-to-day ops across a 5-person team, prioritizing features from customer feedback.
 
-**Ionava** — Financial Health & Wellness Platform backed by Angel Investors | Link · September 2025 – December 2025
+**Ionava – FinTech** | Financial Health & Wellness Platform; Backed by Angel Investors | Link · September 2025 – December 2025
 
-- Launched a production full-stack platform, owning frontend architecture, backend services, data layers and security.
+- Launched a production full-stack FinTech app, owning frontend architecture, backend services, data layers and security.
 - Built stateful user flows and API integrations for financial-health planning, Health Score and Wellness Wallet functionality.
 
-### EDUCATION
+### SKILLS
 
-**University of California, Los Angeles (UCLA)** — Los Angeles, CA
-*B.S. in Statistics and Data Science; B.A. in Business Economics (Double Major)* · September 2021 – June 2025
-
-- GPA: 3.8/4.0 | Dean's Honor List (2022-2025) | William F. Sharpe Fellow | Start-Up Nation Fellow
-- Honors: $10K GenAI & Health Innovation Grant; Innovate@UCLA Tech Challenge (1st); FBRC.ai x Luma AI Hackathon (2nd)
+**AI/ML:** LLMs & Agentic Systems • RAG • RLHF • LangChain • Jinja • Voice AI (Retell, Deepgram, ElevenLabs) • MCP • NLP
+**Programming:** Python (PyTorch, Pandas) • SQL • TypeScript • JavaScript • React/Next.js • Expo • APIs • Swift (iOS) • R • C++
+**Backend & Data:** Databricks (Certified GenAI Eng.) • FastAPI • PostgreSQL • MongoDB Atlas • Supabase • PySpark • Tableau
+**Cloud & Tools:** Azure • AWS • GCP • Docker • CI/CD • GitHub Actions • Vercel • Stripe • Sentry • PostHog • Terraform • Linear
+**Integration & Delivery:** REST APIs • OAuth/SSO (Okta, SAML) • Webhooks • Technical Scoping • VPC/On-prem Deployment
 
 ---
 
 ## Site sync status
 
-The site (`content/*.md` and `src/components/content/*.tsx`) tracks this resume. As of the v2 sync (August 2026) the following are reconciled:
+Synced December 2026 from the Dec 17 resume. `public/resume.pdf` is that version.
 
 | Area | State on site |
 | --- | --- |
-| PwC location / title | San Francisco, CA · Experienced Associate (with the LA → SF promotion kept as two entries) |
-| PwC bullet 1 | Azure (FastAPI, Postgres, OpenAI), 50+ users — matches resume |
-| PwC bullet 2 | "gated by evals" wording — matches resume |
-| Wist title | Product Engineer |
-| Vault / Ionava | Closed date ranges (Dec 2025 – Mar 2026 · Sep 2025 – Dec 2025) |
-| Skills | Superset of resume; Tableau added, conceptual AI/ML + delivery items carry lucide icons |
+| PwC title | AI Product Engineer, with the LA → SF promotion kept as two entries |
+| PwC bullets | All 5 resume bullets, plus the customer analytics dashboards bullet the resume cut |
+| Wist | Product Engineer. Bullets match the resume |
+| Skills | Superset of resume. Voice AI added |
 
-The site is intentionally a **superset**: it keeps roles the resume cut for space (Atar, Mobalytics, CNSI, GlobalHunt, all Leadership) and splits Zeta into its two real internships. About/bio is sourced from LinkedIn and is not driven by this resume.
+The site is intentionally a **superset**: it keeps roles the resume cut for space (Vault, Atar, Mobalytics, CNSI, GlobalHunt, all Leadership) and splits Zeta into its two real internships.
 
 ## Open items on the resume itself
 
@@ -107,7 +100,7 @@ The site is intentionally a **superset**: it keeps roles the resume cut for spac
 - **Zeta entry** shows a single *Generative AI Product Intern* title spanning June 2023 – August 2024. The GenAI role was summer 2024; the 50M-records analytics work was a separate Data Science & Analytics internship in summer 2023.
 - **ClearTax** header reads "ClearTax India" while the bullet says "Clear's"; the location column already carries the country.
 - **Terraform** in Skills was flagged as unconfirmed.
-- **Vault / Ionava "| Link"** is placeholder text (the site uses the real joinvault.app / ionava.com links).
+- **Wist / Ionava "| Link"** is placeholder text (the site uses the real wist.health / ionava.com links).
 
 ## Other tracks
 

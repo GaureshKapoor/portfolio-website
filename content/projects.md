@@ -37,11 +37,11 @@ I launched Ionava as a full-stack production platform, owning the frontend archi
 **Role:** Product Engineer
 **Period:** Jan 2025 – Sep 2025
 **Link:** [wist.health](https://www.wist.health)
-**Stack:** iOS (Swift / Expo), Web, LLM conversational flows, Session-state management
+**Stack:** iOS (Swift / Expo), Web, Voice AI (ElevenLabs), LLM conversational flows, Session memory
 
-**Hook:** A web + iOS mental-health AI app, published on the App Store.
+**Hook:** A web + iOS mental-health AI companion, taken from clinician discovery to closed beta on TestFlight.
 
-Wist is an AI-native wellness platform with adaptive UX and personalized support flows for guided mental-health journeys. I engineered the web and iOS apps and implemented the LLM-powered conversational workflows and session-state management that deliver context-aware reflections and in-app support. We shipped through TestFlight and the App Store, iterating on the core experience, and the work earned a $10K mental-health innovation grant. Built under the Larta Heal.LA 2025 accelerator.
+Wist is an AI-native wellness platform with adaptive UX and personalized support flows for guided mental-health journeys. I engineered the web and iOS apps and designed voice-first daily check-ins on a streaming STT, LLM, TTS pipeline with turn detection and persistent session memory, so each conversation builds on prior context. We shipped a closed beta through TestFlight, iterating on the core experience, and the work earned a $10K mental-health innovation grant. Built under the Larta Heal.LA 2025 accelerator.
 
 ---
 
