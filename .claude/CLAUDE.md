@@ -167,9 +167,13 @@ footer + contact use them. WhatsApp/Instagram/X use inline brand SVGs in `src/co
 - shadcn/ui components live in `src/components/ui/` — add new ones with `npx shadcn@latest add <component>`, don't hand-roll them
 - Framer Motion is available for animations — use it for transitions and entrance effects
 
+## Automatic checks
+
+`.github/workflows/ci.yml` runs lint, types, tests and build on every pull request into `main` and every push to `update`. `main` is locked: changes need a pull request and the `checks` job must pass. Run the same checks locally with `npm run lint && npm run typecheck && npm test && npm run build`.
+
 ## Pull Requests & Claude CI
 
-Two GitHub Actions are installed in `.github/workflows/` (both bill against the Claude subscription via `CLAUDE_CODE_OAUTH_TOKEN`, not a separate API account):
+Two Claude GitHub Actions are installed in `.github/workflows/` (both bill against the Claude subscription via `CLAUDE_CODE_OAUTH_TOKEN`, not a separate API account):
 
 - `claude.yml` — responds to `@claude <request>` mentions in issues/PRs. On-demand only; costs nothing unless invoked.
 - `claude-code-review.yml` — full automated PR review, **gated behind the `claude-review` label**. It runs only when that label is added to a PR. This is deliberate: it does NOT auto-run on every push (that wasted usage on a solo repo).
