@@ -94,8 +94,6 @@ Synced December 2026 from the Dec 17 resume. `public/resume.pdf` is that version
 
 The site is intentionally a **superset**: it keeps roles the resume cut for space (Vault, Atar, Mobalytics, CNSI, GlobalHunt, all Leadership) and splits Zeta into its two real internships.
 
-**Confirmed by Gauresh, December 2026:** Wist was a closed beta on TestFlight, not an App Store release. The site title is "AI Product Engineer". Site copy leans toward FDE and AI PM roles, including About.
-
 ## Open items on the resume itself
 
 - **"Owned 5+ deployments"** — be ready to name all five in an interview; it's the kind of number that gets probed first.
