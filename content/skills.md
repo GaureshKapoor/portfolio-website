@@ -18,7 +18,7 @@ FastAPI, PostgreSQL, MongoDB, Supabase, Databricks, PySpark, ETL/ELT, Docker, Te
 
 ## ML & AI Tooling
 
-LLMs & Agentic Systems, LangChain, MCP, RAG, Evals, RLHF, Anthropic API, OpenAI API, PyTorch, TensorFlow, Scikit-learn, Hugging Face, Jupyter, Ollama, OpenRouter
+LLMs & Agentic Systems, LangChain, MCP, RAG, Evals, RLHF, Voice AI (Retell, Deepgram, ElevenLabs), Anthropic API, OpenAI API, PyTorch, TensorFlow, Scikit-learn, Hugging Face, Jupyter, Ollama, OpenRouter
 
 ## Product & Analytics
 
