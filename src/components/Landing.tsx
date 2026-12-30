@@ -58,16 +58,14 @@ const Landing = () => {
             variants={staggerItem}
             className="font-mono text-[13px] md:text-sm font-normal tracking-tight text-muted-foreground/80 mb-4"
           >
-            Building agentic AI 0→1 for enterprise ops
+            Forward deployed AI, from discovery to go-live
           </motion.p>
 
           <motion.p
             variants={staggerItem}
             className="text-lg text-muted-foreground max-w-xl leading-relaxed mb-10"
           >
-            Equal parts engineer and operator, I build AI products at the
-            intersection of data and business, and enjoy owning the full
-            product + delivery lifecycle.
+            I build AI products and deploy them inside Fortune 500 and PE-backed companies, owning product, engineering, and delivery.
           </motion.p>
 
           <motion.nav variants={staggerItem} className="mb-12">

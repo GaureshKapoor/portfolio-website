@@ -9,7 +9,7 @@ behind them, not with client outcomes. Where the FDE version says "deployed insi
 one says what was built and how. Projects move above work experience if the target is engineering-heavy.
 
 **What to pull forward from the shared record:** Vault (solo full-stack, 0→1, owns every system), Ionava,
-Wist Health (App Store ship), FrameForge, PwC platform/carveout engineering, Zeta GenAI, the ML foundations
+Wist Health (closed beta on TestFlight), FrameForge, PwC platform/carveout engineering, Zeta GenAI, the ML foundations
 projects (Cassava CNN, driver distraction, pneumonia detection), CS/stats coursework.
 
 ---

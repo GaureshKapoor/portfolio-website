@@ -146,7 +146,7 @@ footer + contact use them. WhatsApp/Instagram/X use inline brand SVGs in `src/co
 **Projects being built:**
 1. **Vault** — full-stack AI platform for agentic task planning
 2. **Ionava** — fintech wellness app (angel-backed)
-3. **Wist Health** — mental-health AI app published on the App Store (through an accelerator)
+3. **Wist Health** — mental-health AI app, closed beta on TestFlight (through an accelerator)
 
 **Achievements:** William F. Sharpe Fellow, $10K GenAI & Health Innovation Grant, FBRC.ai × Luma AI Hackathon
 

@@ -87,14 +87,14 @@ Synced December 2026 from the Dec 17 resume. `public/resume.pdf` is that version
 
 | Area | State on site |
 | --- | --- |
-| PwC title | AI Product Engineer (Experienced Associate), with the LA → SF promotion kept as two entries |
+| PwC title | AI Product Engineer, with the LA → SF promotion kept as two entries |
 | PwC bullets | All 5 resume bullets, plus the customer analytics dashboards bullet the resume cut |
 | Wist | Product Engineer. Bullets match the resume |
 | Skills | Superset of resume. Voice AI added |
 
-The site is intentionally a **superset**: it keeps roles the resume cut for space (Vault, Atar, Mobalytics, CNSI, GlobalHunt, all Leadership) and splits Zeta into its two real internships. About/bio is sourced from LinkedIn and is not driven by this resume.
+The site is intentionally a **superset**: it keeps roles the resume cut for space (Vault, Atar, Mobalytics, CNSI, GlobalHunt, all Leadership) and splits Zeta into its two real internships.
 
-**To confirm:** this resume says Wist reached a *closed beta launch*. The site's About and Projects pages say it was *published on the App Store*.
+**Confirmed by Gauresh, December 2026:** Wist was a closed beta on TestFlight, not an App Store release. The site title is "AI Product Engineer". Site copy leans toward FDE and AI PM roles, including About.
 
 ## Open items on the resume itself
 

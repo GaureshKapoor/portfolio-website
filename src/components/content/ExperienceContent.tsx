@@ -19,11 +19,11 @@ const primary: Experience[] = [
     company: "PwC",
     logo: "/logos/pwc.png",
     link: "https://www.pwc.com",
-    role: "AI Product Engineer (Experienced Associate)",
+    role: "AI Product Engineer",
     period: "Jun 2026 – Present",
     location: "San Francisco Bay Area",
     descriptor:
-      "A global professional-services network. Relocated to the Bay Area and geared up for more, driving AI-native product development inside the Technology & Data practice.",
+      "Applied AI and agent deployment. I own AI products for Fortune 500 and PE-backed clients from discovery to go-live, working inside their own infrastructure.",
     bullets: [
       "Launched a peer intelligence platform that benchmarks competitor KPIs from SEC filings and live news via RAG, plus a Retell voice agent (Deepgram STT, ElevenLabs TTS) giving finance executives cited answers with confidence scores.",
       "Architected and deployed an AI reporting platform on Azure (FastAPI, Postgres, OpenAI) for a Fortune 500 finance team, replacing the manual 10-K and quarterly filing process and cutting deliverable production from ~8 hours to 45 minutes for 50+ users.",
@@ -53,7 +53,7 @@ const primary: Experience[] = [
     descriptor:
       "B2B mental-health AI built under the Larta Heal.LA 2025 accelerator. I owned Product, Operations, Data, GTM, and Partnerships.",
     bullets: [
-      "Owned product for an AI wellness companion (web + iOS) grounded in psychotherapy, taking it from clinician discovery to closed beta launch; scoped the B2B offering giving employers anonymized, team-level wellbeing insight.",
+      "Owned product for an AI wellness companion (web + iOS) grounded in psychotherapy, taking it from clinician discovery to a closed beta launch on TestFlight; scoped the B2B offering giving employers anonymized, team-level wellbeing insight.",
       "Designed voice-first daily check-ins on a streaming STT, LLM, TTS pipeline (ElevenLabs) with turn detection and persistent session memory, so each conversation builds on the user's prior context and stress patterns.",
       "Led roadmap, tech architecture, and day-to-day ops across a 5-person team, prioritizing features from customer feedback.",
     ],
